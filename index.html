@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rehnuma Reza — Senior iOS & Full-Stack Software Engineer</title>
+  <title>Rehnuma Reza — Software Engineer II · iOS & Full-Stack</title>
   
-  <!-- Inter Google Font -->
+  <!-- Inter & Fira Code Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -23,6 +23,7 @@
           },
           colors: {
             navy: {
+              950: '#060a14',
               900: '#070d1c',
               850: '#0a1329',
               800: '#0f172a',
@@ -40,11 +41,8 @@
     }
   </script>
 
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-
   <style>
-    /* Custom Scrollbar */
+    /* Smooth Scrollbar */
     ::-webkit-scrollbar {
       width: 7px;
     }
@@ -59,7 +57,7 @@
       background: #334155;
     }
 
-    /* Spotlight gradient wrapper */
+    /* Radial mouse spotlight */
     .spotlight {
       pointer-events: none;
       position: fixed;
@@ -68,7 +66,7 @@
       transition: background 0.15s ease;
     }
 
-    /* Subtle transitions for active nav lines */
+    /* Animated nav indicator line */
     .nav-indicator {
       transition: width 0.25s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.25s ease;
     }
@@ -92,7 +90,7 @@
 
 <body class="bg-navy-850 text-slate-400 font-sans leading-relaxed selection:bg-teal-400/20 selection:text-teal-300 relative antialiased min-h-screen">
   
-  <!-- Mouse Spotlight Effect Layer (Brittany Chiang style) -->
+  <!-- Interactive Cursor Spotlight Layer -->
   <div id="pointer-spotlight" class="spotlight"></div>
 
   <div class="mx-auto min-h-screen max-w-screen-xl px-6 py-12 md:px-12 md:py-20 lg:px-24 lg:py-0">
@@ -111,9 +109,32 @@
             <h2 class="text-lg font-medium tracking-tight text-teal-accent sm:text-xl">
               Software Engineer II · iOS &amp; Full-Stack
             </h2>
+            <p class="mt-4 max-w-sm text-sm leading-relaxed text-slate-400">
+              Crafting polished, high-performance mobile architectures and resilient web applications with over 5 years of engineering experience.
+            </p>
+
+            <!-- Tech Stack Chips (Immediate follow-up) -->
+            <div class="pt-3 flex flex-wrap gap-1.5 max-w-md" aria-label="Core Technical Skills">
             <p class="mt-4 max-w-xs text-sm leading-relaxed text-slate-400">
               Crafting polished, high-performance mobile architectures and resilient web applications with over 5 years of engineering experience.
             </p>
+
+            <!-- Tech Stack Chips (Distinct subtle slate/indigo aesthetic) -->
+            <div class="mt-4 flex flex-wrap gap-1.5 max-w-sm" aria-label="Core Technical Skills">
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-0.5 text-xs font-mono font-medium text-slate-300 border border-slate-700/80 hover:border-teal-400/40 hover:text-slate-100 hover:bg-slate-700/60 transition-all cursor-default">Swift</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-0.5 text-xs font-mono font-medium text-slate-300 border border-slate-700/80 hover:border-teal-400/40 hover:text-slate-100 hover:bg-slate-700/60 transition-all cursor-default">SwiftUI</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-0.5 text-xs font-mono font-medium text-slate-300 border border-slate-700/80 hover:border-teal-400/40 hover:text-slate-100 hover:bg-slate-700/60 transition-all cursor-default">UIKit</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-0.5 text-xs font-mono font-medium text-slate-300 border border-slate-700/80 hover:border-teal-400/40 hover:text-slate-100 hover:bg-slate-700/60 transition-all cursor-default">Combine</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-0.5 text-xs font-mono font-medium text-slate-300 border border-slate-700/80 hover:border-teal-400/40 hover:text-slate-100 hover:bg-slate-700/60 transition-all cursor-default">React</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-0.5 text-xs font-mono font-medium text-slate-300 border border-slate-700/80 hover:border-teal-400/40 hover:text-slate-100 hover:bg-slate-700/60 transition-all cursor-default">Spring Boot</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-0.5 text-xs font-mono font-medium text-slate-300 border border-slate-700/80 hover:border-teal-400/40 hover:text-slate-100 hover:bg-slate-700/60 transition-all cursor-default">Java</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-0.5 text-xs font-mono font-medium text-slate-300 border border-slate-700/80 hover:border-teal-400/40 hover:text-slate-100 hover:bg-slate-700/60 transition-all cursor-default">Python</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-0.5 text-xs font-mono font-medium text-slate-300 border border-slate-700/80 hover:border-teal-400/40 hover:text-slate-100 hover:bg-slate-700/60 transition-all cursor-default">PostgreSQL</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-0.5 text-xs font-mono font-medium text-slate-300 border border-slate-700/80 hover:border-teal-400/40 hover:text-slate-100 hover:bg-slate-700/60 transition-all cursor-default">MySQL</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-0.5 text-xs font-mono font-medium text-slate-300 border border-slate-700/80 hover:border-teal-400/40 hover:text-slate-100 hover:bg-slate-700/60 transition-all cursor-default">REST APIs</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-0.5 text-xs font-mono font-medium text-slate-300 border border-slate-700/80 hover:border-teal-400/40 hover:text-slate-100 hover:bg-slate-700/60 transition-all cursor-default">AVKit</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-0.5 text-xs font-mono font-medium text-slate-300 border border-slate-700/80 hover:border-teal-400/40 hover:text-slate-100 hover:bg-slate-700/60 transition-all cursor-default">Core Data</span>
+            </div>
           </div>
 
           <!-- Status badge -->
@@ -128,8 +149,8 @@
             </span>
           </div>
 
-          <!-- Desktop Navigation Headlines (ScrollSpy enabled) -->
-          <nav class="nav hidden lg:block mt-16" aria-label="In-page jump links">
+          <!-- Desktop Navigation Headlines (ScrollSpy enabled) with enhanced top margin before About -->
+          <nav class="nav hidden lg:block mt-24 mb-24" aria-label="In-page jump links">
             <ul class="w-max space-y-4">
               <li>
                 <a class="group flex items-center py-1 nav-link active-nav" href="#about" data-section="about">
@@ -168,7 +189,7 @@
         <!-- ========================================== -->
         <!-- CLEAN SINGLE ROW: Social & Contact Icons   -->
         <!-- ========================================== -->
-        <div class="mt-12 lg:mt-0 flex items-center gap-4">
+        <div class="mt-12 lg:mt-0 pt-4 flex items-center gap-4">
           <!-- GitHub Icon -->
           <a href="https://github.com/deepty11" target="_blank" rel="noreferrer noopener" aria-label="GitHub Profile" title="GitHub: github.com/deepty11" class="text-slate-400 hover:text-teal-accent transition-colors">
             <svg class="h-6 w-6 fill-current hover:scale-110 transition-transform" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -209,7 +230,7 @@
 
             <!-- Paragraph 2: High-Level iOS Expertise -->
             <p>
-              My native mobile focus centers around the Apple ecosystem, engineering scalable client applications using <span class="text-slate-100 font-medium">Swift</span>, <span class="text-slate-100 font-medium">UIKit</span>, <span class="text-slate-100 font-medium">SwiftUI</span>. I emphasize clean modular design patterns (MVVM and MVC), asynchronous reactive data streams, fluid user interfaces, and robust state management to ensure seamless, battery-conscious, and production-grade user experiences.
+              My native mobile focus centers around the Apple ecosystem, engineering scalable client applications using <span class="text-slate-100 font-medium">Swift</span>, <span class="text-slate-100 font-medium">UIKit</span>, <span class="text-slate-100 font-medium">SwiftUI</span>, and <span class="text-slate-100 font-medium">Combine</span>. I emphasize clean modular design patterns (MVVM and MVC), asynchronous reactive data streams, fluid user interfaces, and robust state management to ensure seamless, battery-conscious, and production-grade user experiences.
             </p>
 
             <!-- Paragraph 3: Interest & Contributions in Full-Stack -->
@@ -240,7 +261,7 @@
                   <div>
                     <a href="https://www.therapservices.net" target="_blank" rel="noreferrer noopener" class="inline-flex items-baseline font-medium leading-tight text-slate-100 hover:text-teal-accent focus-visible:text-teal-accent group/link text-base">
                       <span class="absolute -inset-x-4 -inset-y-2.5 hidden rounded md:-inset-x-6 md:-inset-y-4 lg:block"></span>
-                      <span>Software Engineer II · <span class="inline-block">Therap (BD) Ltd <i data-lucide="arrow-up-right" class="inline-block ml-1 h-4 w-4 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none"></i></span></span>
+                      <span>Software Engineer II · <span class="inline-block">Therap (BD) Ltd <svg class="inline-block ml-1 h-3.5 w-3.5 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span></span>
                     </a>
                   </div>
                   <div class="text-slate-400 text-xs mt-1 font-mono">Mobile Team</div>
@@ -253,7 +274,7 @@
                   <li class="rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300 font-mono">AVKit</li>
                   <li class="rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300 font-mono">VNDocumentScanner</li>
                   <li class="rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300 font-mono">Alamofire</li>
-                  <li class="rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300 font-mono">Localization</li>
+                  <li class="rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300 font-mono">Spanish Localization</li>
                   <li class="rounded-full bg-teal-400/10 px-3 py-1 text-xs font-medium leading-5 text-teal-300 font-mono">REST APIs</li>
                 </ul>
               </div>
@@ -331,7 +352,7 @@
                   <div>
                     <a href="https://brotecs.com" target="_blank" rel="noreferrer noopener" class="inline-flex items-baseline font-medium leading-tight text-slate-100 hover:text-teal-accent focus-visible:text-teal-accent group/link text-base">
                       <span class="absolute -inset-x-4 -inset-y-2.5 hidden rounded md:-inset-x-6 md:-inset-y-4 lg:block"></span>
-                      <span>Junior Software Engineer & Intern · <span class="inline-block">Brotecs Technologies Limited <i data-lucide="arrow-up-right" class="inline-block ml-1 h-4 w-4 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none"></i></span></span>
+                      <span>Junior Software Engineer & Intern · <span class="inline-block">Brotecs Technologies Limited <svg class="inline-block ml-1 h-3.5 w-3.5 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span></span>
                     </a>
                   </div>
                   <div class="text-slate-400 text-xs mt-1 font-mono">Mobile App & IoT Division</div>
@@ -379,11 +400,11 @@
 
           </div>
           
-          <!-- Download CV Link -->
+          <!-- Contact / Resume Link -->
           <div class="mt-12">
             <a href="mailto:rehnuma.reza11@gmail.com?subject=Inquiry%20from%20Portfolio" class="inline-flex items-center font-semibold leading-tight text-slate-200 group hover:text-teal-accent">
               <span class="border-b border-transparent pb-px transition group-hover:border-teal-accent">Get In Touch for Full Resume & Recommendations</span>
-              <i data-lucide="arrow-right" class="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1"></i>
+              <svg class="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
             </a>
           </div>
         </section>
@@ -402,7 +423,7 @@
               
               <div class="z-10 mb-2 sm:col-span-2">
                 <div class="rounded-lg border border-slate-700/60 bg-navy-800 p-2.5 text-center flex items-center justify-center h-20 text-teal-300">
-                  <i data-lucide="layers" class="w-8 h-8 opacity-80 group-hover:scale-110 transition-transform"></i>
+                  <svg class="w-8 h-8 opacity-80 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
                 </div>
               </div>
 
@@ -410,7 +431,7 @@
                 <h3 class="font-medium leading-snug text-slate-100">
                   <a href="https://github.com/deepty11" target="_blank" rel="noreferrer noopener" class="inline-flex items-baseline font-medium leading-tight text-slate-100 hover:text-teal-accent focus-visible:text-teal-accent group/link text-base">
                     <span class="absolute -inset-x-4 -inset-y-2.5 hidden rounded md:-inset-x-6 md:-inset-y-4 lg:block"></span>
-                    <span>ERP Management System <i data-lucide="arrow-up-right" class="inline-block ml-1 h-4 w-4 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none"></i></span>
+                    <span>ERP Management System <svg class="inline-block ml-1 h-3.5 w-3.5 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
                   </a>
                   <div class="text-xs text-slate-400 font-mono mt-0.5">Enterprise Web Application · 2025</div>
                 </h3>
@@ -432,7 +453,7 @@
               
               <div class="z-10 mb-2 sm:col-span-2">
                 <div class="rounded-lg border border-slate-700/60 bg-navy-800 p-2.5 text-center flex items-center justify-center h-20 text-teal-300">
-                  <i data-lucide="smartphone" class="w-8 h-8 opacity-80 group-hover:scale-110 transition-transform"></i>
+                  <svg class="w-8 h-8 opacity-80 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg>
                 </div>
               </div>
 
@@ -440,7 +461,7 @@
                 <h3 class="font-medium leading-snug text-slate-100">
                   <a href="https://github.com/deepty11" target="_blank" rel="noreferrer noopener" class="inline-flex items-baseline font-medium leading-tight text-slate-100 hover:text-teal-accent focus-visible:text-teal-accent group/link text-base">
                     <span class="absolute -inset-x-4 -inset-y-2.5 hidden rounded md:-inset-x-6 md:-inset-y-4 lg:block"></span>
-                    <span>Exquizit — Interactive iOS Quiz App <i data-lucide="arrow-up-right" class="inline-block ml-1 h-4 w-4 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none"></i></span>
+                    <span>Exquizit — Interactive iOS Quiz App <svg class="inline-block ml-1 h-3.5 w-3.5 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
                   </a>
                   <div class="text-xs text-slate-400 font-mono mt-0.5">Native iOS · 2022</div>
                 </h3>
@@ -462,7 +483,7 @@
               
               <div class="z-10 mb-2 sm:col-span-2">
                 <div class="rounded-lg border border-slate-700/60 bg-navy-800 p-2.5 text-center flex items-center justify-center h-20 text-teal-300">
-                  <i data-lucide="brain-circuit" class="w-8 h-8 opacity-80 group-hover:scale-110 transition-transform"></i>
+                  <svg class="w-8 h-8 opacity-80 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 2a4 4 0 0 1 4 4c0 1.5-.8 2.8-2 3.5V11a2 2 0 0 1-2 2h0a2 2 0 0 1-2-2V9.5C8.8 8.8 8 7.5 8 6a4 4 0 0 1 4-4z"></path><path d="M10 13v3a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2v-3"></path><path d="M12 18v4"></path></svg>
                 </div>
               </div>
 
@@ -470,7 +491,7 @@
                 <h3 class="font-medium leading-snug text-slate-100">
                   <a href="#publications" class="inline-flex items-baseline font-medium leading-tight text-slate-100 hover:text-teal-accent focus-visible:text-teal-accent group/link text-base">
                     <span class="absolute -inset-x-4 -inset-y-2.5 hidden rounded md:-inset-x-6 md:-inset-y-4 lg:block"></span>
-                    <span>Deep Learning GI Disease & Landmark Detection <i data-lucide="arrow-up-right" class="inline-block ml-1 h-4 w-4 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none"></i></span>
+                    <span>Deep Learning GI Disease & Landmark Detection <svg class="inline-block ml-1 h-3.5 w-3.5 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
                   </a>
                   <div class="text-xs text-slate-400 font-mono mt-0.5">Master's Thesis · 2021</div>
                 </h3>
@@ -492,7 +513,7 @@
               
               <div class="z-10 mb-2 sm:col-span-2">
                 <div class="rounded-lg border border-slate-700/60 bg-navy-800 p-2.5 text-center flex items-center justify-center h-20 text-teal-300">
-                  <i data-lucide="film" class="w-8 h-8 opacity-80 group-hover:scale-110 transition-transform"></i>
+                  <svg class="w-8 h-8 opacity-80 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="2.18" ry="2.18"></rect><line x1="7" x2="7" y1="2" y2="22"></line><line x1="17" x2="17" y1="2" y2="22"></line><line x1="2" x2="22" y1="12" y2="12"></line><line x1="2" x2="7" y1="7" y2="7"></line><line x1="2" x2="7" y1="17" y2="17"></line><line x1="17" x2="22" y1="17" y2="17"></line><line x1="17" x2="22" y1="7" y2="7"></line></svg>
                 </div>
               </div>
 
@@ -500,7 +521,7 @@
                 <h3 class="font-medium leading-snug text-slate-100">
                   <a href="https://github.com/deepty11" target="_blank" rel="noreferrer noopener" class="inline-flex items-baseline font-medium leading-tight text-slate-100 hover:text-teal-accent focus-visible:text-teal-accent group/link text-base">
                     <span class="absolute -inset-x-4 -inset-y-2.5 hidden rounded md:-inset-x-6 md:-inset-y-4 lg:block"></span>
-                    <span>Movie Feed iOS Application <i data-lucide="arrow-up-right" class="inline-block ml-1 h-4 w-4 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none"></i></span>
+                    <span>Movie Feed iOS Application <svg class="inline-block ml-1 h-3.5 w-3.5 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
                   </a>
                   <div class="text-xs text-slate-400 font-mono mt-0.5">Native iOS · 2021</div>
                 </h3>
@@ -522,7 +543,7 @@
               
               <div class="z-10 mb-2 sm:col-span-2">
                 <div class="rounded-lg border border-slate-700/60 bg-navy-800 p-2.5 text-center flex items-center justify-center h-20 text-teal-300">
-                  <i data-lucide="file-text" class="w-8 h-8 opacity-80 group-hover:scale-110 transition-transform"></i>
+                  <svg class="w-8 h-8 opacity-80 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" x2="8" y1="13" y2="13"></line><line x1="16" x2="8" y1="17" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
                 </div>
               </div>
 
@@ -530,7 +551,7 @@
                 <h3 class="font-medium leading-snug text-slate-100">
                   <a href="https://github.com/deepty11" target="_blank" rel="noreferrer noopener" class="inline-flex items-baseline font-medium leading-tight text-slate-100 hover:text-teal-accent focus-visible:text-teal-accent group/link text-base">
                     <span class="absolute -inset-x-4 -inset-y-2.5 hidden rounded md:-inset-x-6 md:-inset-y-4 lg:block"></span>
-                    <span>The Prescription Generator <i data-lucide="arrow-up-right" class="inline-block ml-1 h-4 w-4 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none"></i></span>
+                    <span>The Prescription Generator <svg class="inline-block ml-1 h-3.5 w-3.5 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
                   </a>
                   <div class="text-xs text-slate-400 font-mono mt-0.5">Healthcare Web App · 2020</div>
                 </h3>
@@ -552,7 +573,7 @@
               
               <div class="z-10 mb-2 sm:col-span-2">
                 <div class="rounded-lg border border-slate-700/60 bg-navy-800 p-2.5 text-center flex items-center justify-center h-20 text-teal-300">
-                  <i data-lucide="cpu" class="w-8 h-8 opacity-80 group-hover:scale-110 transition-transform"></i>
+                  <svg class="w-8 h-8 opacity-80 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"></rect><rect width="6" height="6" x="9" y="9"></rect><path d="M15 2v1"></path><path d="M15 21v1"></path><path d="M9 2v1"></path><path d="M9 21v1"></path><path d="M2 15h1"></path><path d="M21 15h1"></path><path d="M2 9h1"></path><path d="M21 9h1"></path></svg>
                 </div>
               </div>
 
@@ -560,7 +581,7 @@
                 <h3 class="font-medium leading-snug text-slate-100">
                   <a href="#publications" class="inline-flex items-baseline font-medium leading-tight text-slate-100 hover:text-teal-accent focus-visible:text-teal-accent group/link text-base">
                     <span class="absolute -inset-x-4 -inset-y-2.5 hidden rounded md:-inset-x-6 md:-inset-y-4 lg:block"></span>
-                    <span>IoT & Wi-Fi Door Access Control System <i data-lucide="arrow-up-right" class="inline-block ml-1 h-4 w-4 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none"></i></span>
+                    <span>IoT & Wi-Fi Door Access Control System <svg class="inline-block ml-1 h-3.5 w-3.5 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
                   </a>
                   <div class="text-xs text-slate-400 font-mono mt-0.5">Graduation Project & IEEE Published · 2019</div>
                 </h3>
@@ -627,7 +648,7 @@
                 <h3 class="font-medium leading-snug text-slate-100">
                   <a href="https://doi.org/10.1109/RAAICON48939.2019.09" target="_blank" rel="noreferrer noopener" class="inline-flex items-baseline font-medium leading-tight text-slate-100 hover:text-teal-accent focus-visible:text-teal-accent group/link text-base">
                     <span class="absolute -inset-x-4 -inset-y-2.5 hidden rounded md:-inset-x-6 md:-inset-y-4 lg:block"></span>
-                    <span>IoT and Wi-Fi Based Door Access Control System using Mobile Application <i data-lucide="arrow-up-right" class="inline-block ml-1 h-4 w-4 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none"></i></span>
+                    <span>IoT and Wi-Fi Based Door Access Control System using Mobile Application <svg class="inline-block ml-1 h-3.5 w-3.5 transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
                   </a>
                 </h3>
                 <p class="mt-2 text-xs font-mono text-teal-accent">
@@ -692,7 +713,7 @@
             <div class="rounded-xl border border-slate-800/80 bg-navy-900/40 p-5">
               <div class="flex items-center gap-3">
                 <div class="rounded bg-teal-400/10 p-2 text-teal-300">
-                  <i data-lucide="award" class="w-5 h-5"></i>
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg>
                 </div>
                 <div>
                   <h4 class="text-sm font-semibold text-slate-200">The Complete 2020 Web Development Bootcamp</h4>
@@ -721,11 +742,6 @@
 
     </div>
   </div>
-
-  <!-- Lucide Icons Rendering -->
-  <script>
-    lucide.createIcons();
-  </script>
 
   <!-- Interactive Cursor Spotlight Script -->
   <script>
